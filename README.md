@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GWT-RPC Tools — Burp Suite Extension
 
 A Burp Suite extension for penetration testing of GWT-RPC (Google Web Toolkit Remote Procedure Call) applications.
@@ -168,3 +169,7 @@ Blog: [code610.blogspot.com](https://code610.blogspot.com)
 ---
 
 *Built for real-world GWT-RPC penetration testing. Use responsibly and only against systems you are authorized to test.*
+=======
+# GWT-Burp
+Burp extension for pentesting GWT-RPC 
+>>>>>>> f1c18ca682023a15806ef1ef1124836e96c3bcf0
