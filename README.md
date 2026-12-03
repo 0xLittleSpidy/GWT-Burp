@@ -71,8 +71,8 @@ GWT-RPC uses a proprietary pipe-delimited wire format that is difficult to work 
 ## Build
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/gwt-burp.git
-cd gwt-burp
+git clone https://github.com/c610/GWT-Burp.git
+cd GWT-Burp
 mvn clean package
 ```
 
@@ -161,8 +161,7 @@ MIT License — see [LICENSE](LICENSE) file.
 
 ## Author
 
-Jakub — Security Researcher & Penetration Tester  
-HackerOne: [simpletester](https://hackerone.com/simpletester)  
+Cody Sixteen — Security Researcher & Penetration Tester  
 Blog: [code610.blogspot.com](https://code610.blogspot.com)
 
 ---
